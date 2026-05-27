@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="Result"></p>
+    <script>
+        function additionofnumber() {
+            var i
+            var addition = 0
+            for (i = 0; i < arguments.length; i++) {
+                addition = arguments[i] + addition
+            }
+            return addition
+        }
+        document.getElementById("Result").innerHTML = additionofnumber(4, 68, 4)
+    </script>
+</body>
+
+</html>

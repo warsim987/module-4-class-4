@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Finding the largest number with the help of an argument object.</h2>
+    <p id="Result"></p>
+    <script>
+        function maximumnumber() {
+            var i
+            var max = 0
+            for (i = 0; i < arguments.length; i++) {
+                if (arguments[i] > max) {
+                    max = arguments[i]
+                }
+            }
+            return max
+        }
+        document.getElementById("Result").innerHTML = maximumnumber(100, 34, 56, 74, 544, 65)
+    </script>
+</body>
+
+</html>
